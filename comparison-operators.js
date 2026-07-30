@@ -17,3 +17,4 @@ let y = 10;
 console.log(x === y); // Output: false (strict equal to, checks value and type)
 console.log(x !== y); // Output: true (strict not equal to, checks value and type)
 console.log(x == y); // Output: true (equal to, checks value only)
+console.log(x != y); // Output: false (not equal to, checks value only)
